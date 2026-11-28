@@ -37,8 +37,10 @@ layout: page
     <h1>Contact Information</h1>
 
     <ul>
-      <li><b>Email:</b> <a href="mailto:chhoa@stthom.edu">chhoa(at)stthom(dot)edu</a></li>
+      <li><b>Email:</b> <a href="mailto:jfc026@shsu.edu">jfc026(at)shsu(dot)edu</a></li>
       <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/jannatul-ferdous-chhoa-4199151b5/">Jannatul Ferdous Chhoa</a></li>
+      <li><b>Office:</b> <a href="https://maps.app.goo.gl/Wgoqk5gj42SCzEvHA?g_st=ic">LDB</a> 332G</li>
+      <li><b>Address:</b> Lee Drain Building, Ave I, Huntsville, TX 77340</li>
     </ul>
   </div>
 
