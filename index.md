@@ -20,7 +20,7 @@ I am currently a **Visiting Assistant Professor** in the Department of Mathemati
 
 - Metric Properties of Partial and Robust Gromov-Wasserstein Distances, *[accepted](https://par.nsf.gov/biblio/10707818-metric-properties-ofpartial-androbust-gromov-wasserstein-distances) January 2026.*<br>*__J. Chhoa__, M. Ivanitskiy, F. Jiang, S. Li, D. McBride, T. Needham, and K. O'Hare.*
 
-- Supervised Dimension Reduction via Local Gradient Elongation, *[link](https://link.springer.com/chapter/10.1007/978-3-031-87804-6_9) October 2024, WiSDM 2023 Springer Proceedings "Advances in Data Science".*<br>*__J. Chhoa__, L. Huang, A. Little, A. Maurais, K. Morris, M. van der Walt, G. Verma, and R. Wang.*
+- Supervised Dimension Reduction via Local Gradient Elongation, *[published](https://link.springer.com/chapter/10.1007/978-3-031-87804-6_9) September 2025, WiSDM 2023 Springer Proceedings "Advances in Data Science".*<br>*__J. Chhoa__, L. Huang, A. Little, A. Maurais, K. Morris, M. van der Walt, G. Verma, and R. Wang.*
 
 ## Teaching
 
